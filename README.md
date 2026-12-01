@@ -6,6 +6,8 @@ The system uses a powered intake shutter with a small aperture fan, a separate e
 
 ## Status
 
+**December 2026 winter operation:** See the [winter recirculation field note](docs/2026-12-01-winter-recirculation.md) for the sealed intake, indoor box-fan setup, and pending ceiling-blower trial.
+
 The July 2026 paired-output configuration is the last working baseline. Both automations are currently disabled in Home Assistant while the system is under review.
 
 - [Start automation](home-assistant/shop-night-heat-extraction-start.yaml)
@@ -14,6 +16,8 @@ The July 2026 paired-output configuration is the last working baseline. Both aut
 These are separate Home Assistant UI automation exports and should be imported separately.
 
 ## Physical system
+
+This section describes the July 2026 installation as used for the paired-output baseline.
 
 - `switch.damper_switch` controls a J & D VRSG12A-PS 12-inch powered intake shutter and a 10-inch Sarasota Breeze aperture fan through a THIRDREALITY ZigBee smart plug.
 - `switch.blower_switch` controls the larger extraction blower.
@@ -110,6 +114,7 @@ blower-power-profile-summary.csv
 docs/
   damper-install.md
   2026-07-12-night-extraction-run.md
+  2026-12-01-winter-recirculation.md
 home-assistant/
   shop-night-heat-extraction-start.yaml
   shop-night-heat-extraction-stop.yaml
